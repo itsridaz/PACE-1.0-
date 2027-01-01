@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "PACE",
+    "slug": "pace",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.pace.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#243C35",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "@react-native-community/datetimepicker"
+    ],
+    "backgroundColor": "#F8F5EE",
+    "extra": {
+      "eas": {
+        "projectId": "4ac6013b-42e7-4fcb-97d4-e2f79e996754"
+      }
+    }
+  }
+}
